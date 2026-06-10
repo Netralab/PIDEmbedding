@@ -1,0 +1,12 @@
+# Core dependencies
+numpy>=1.21.0
+scikit-learn>=1.0.0
+requests>=2.25.0
+
+# Transformers for ProtBERT
+torch>=2.6.0  # Required due to CVE-2025-32434 security fix
+transformers>=4.45.0
+
+# Testing
+pytest>=7.0.0
+pytest-cov>=3.0.0

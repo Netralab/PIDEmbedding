@@ -1,0 +1,9 @@
+# Sample UniProt protein IDs
+# Lines starting with # are comments
+# Each line should contain one UniProt accession ID
+
+P00533
+P04637
+P38398
+P01308
+P69905

@@ -1,0 +1,2 @@
+[console_scripts]
+protein-embeddings = protein_embeddings.__main__:main
